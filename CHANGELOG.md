@@ -1,5 +1,30 @@
 # Changelog
 
+## [7.4.0](https://github.com/rolehippie/grafana/compare/v7.3.1...v7.4.0) (2026-12-15)
+
+* automated readme update [skip ci] ([cf05355](https://github.com/rolehippie/grafana/commit/cf053556f1b8e43fa3871e0f01e4c7caecfdd398))
+* automated release update [skip ci] ([02c8c0a](https://github.com/rolehippie/grafana/commit/02c8c0a26cb9b9aefe46e296bbe7ba5717423c33))
+* automated release update [skip ci] ([abe3f4f](https://github.com/rolehippie/grafana/commit/abe3f4f7cba234c78e5105378831cd1e62c745c0))
+* automated release update [skip ci] ([7bb9698](https://github.com/rolehippie/grafana/commit/7bb9698b5d15760b4b104711e864abdbacb6ca6b))
+* automated release update [skip ci] ([088678e](https://github.com/rolehippie/grafana/commit/088678eb1f1c131a6cff321ea962fb12563e2237))
+* automated release update [skip ci] ([71ce921](https://github.com/rolehippie/grafana/commit/71ce921c88ad660c749e60871184ab7b2dfda9d3))
+* automated release update [skip ci] ([475930a](https://github.com/rolehippie/grafana/commit/475930aad7f1ca233957339cacca733b88431fef))
+* automated release update [skip ci] ([830fbab](https://github.com/rolehippie/grafana/commit/830fbabc02d62ef365d3c1c841e1a8e6a3cd2f80))
+* automated release update [skip ci] ([c425319](https://github.com/rolehippie/grafana/commit/c42531955cecced5842489a90a2ee53055bd52ad))
+* automated release update [skip ci] ([0999fab](https://github.com/rolehippie/grafana/commit/0999fab766f6125fd6aaf1efdae6fa66250ddecd))
+* automated release update [skip ci] ([4d6e9b5](https://github.com/rolehippie/grafana/commit/4d6e9b59cd5fc5cab240874b14c67fb4fc29f857))
+* automated release update [skip ci] ([49cd20a](https://github.com/rolehippie/grafana/commit/49cd20a954e2a23cdfd5b4f9ef7d3f7376e8ffa0))
+
+### Bugfixes
+
+* set homepath for cli usage ([5eef66b](https://github.com/rolehippie/grafana/commit/5eef66b1b61c0014d4b922e629b6db0925f6f069))
+
+### Dependencies
+
+* **minor:** update dependency community.docker to >=5.4.1,<5.5.0 ([a6d3eed](https://github.com/rolehippie/grafana/commit/a6d3eed4a7ee4460448b4d044182af625da72d09))
+* **minor:** update dependency grafana/grafana to v13.4.0 ([c716b07](https://github.com/rolehippie/grafana/commit/c716b0790360a79b6e2e8cc633167f97fe23828d))
+* **mise:** update dependency prek to v0.6.1 ([1c4dc65](https://github.com/rolehippie/grafana/commit/1c4dc6558e388f35d89112b019563bb852be21e1))
+
 ## [7.3.1](https://github.com/rolehippie/grafana/compare/v7.3.0...v7.3.1) (2026-09-21)
 
 ### Dependencies
